@@ -1,0 +1,153 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap');
+
+    /* 1. CSS: Styling the form */
+
+    .uncial-antiqua-regular {
+  font-family: "Uncial Antiqua", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+    body {
+     
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-image: url('images/123-1236539_fog-clouds-png-transparente-humo-png.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      margin: 0;
+      background-color: #1d1e1f;
+    }
+    .page-title {
+      position: absolute;
+      top: 1rem;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+      color: #f5f5f5;
+      margin: 0;
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 0.25rem 1rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      filter: drop-shadow(20px 20px 10px rgba(0, 0, 0, 0.75));
+      
+    }
+    .signup-container {
+      position: absolute;
+      bottom: 1.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #8c8c8c;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 40px 12px rgba(0, 0, 0, 0.5);
+      width: 100%;
+      max-width: 380px;
+    }
+
+    .form-group {
+      display:flex;
+      flex-direction: row;
+      gap: 1rem;
+      
+    }
+
+    input[type="email"] {
+      padding: 1rem;
+      border: 1px solid #787878;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+
+    input[type="email"]:focus {
+      outline: none;
+      border-color: #4f4f4f;
+    }
+
+    button {
+      padding: 1rem;
+      background-color: #c2c2c2;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    button:hover {
+      background-color: #343434;
+    }
+
+    .message {
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      display: none;
+    }
+
+    .success { color: #15803d; }
+    .error { color: #b91c1c; }
+
+    .side-box {
+      position: absolute;
+      
+      
+      
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .left-box {
+      left: 2rem;
+    }
+
+    .right-box {
+      right: 2rem;
+      
+
+    }
+
+    .left-box.top-box {
+      top: 10rem;
+    }
+
+    .middle-middle-box {
+      bottom: 12rem;
+      
+      background: linear-gradient(rgb(255, 255, 255), rgba(255, 255, 255, 0.01));
+        width: 160px;
+      height: 260px;
+    }
+
+    .right-box.middle-box {
+      top: 50%;
+      transform: translateY(-50%);
+
+    }
+
+    .abox {
+        border-bottom: 1px solid #000000;
+        padding: 5px;
+    }
+    h1 {
+      font-size: 4rem;
+      margin: 0;
+        font-family: 'Uncial Antiqua', cursive;
+    }
+
+    h3 {
+      font-size: 1.75rem;
+      margin: 0;
+      color: #f5f5f5;
+      text-shadow: 10px 10px 10px rgba(255, 255, 255, 0.5);
+    }
+    div img {
+        padding: 2rem;
+    }
+    

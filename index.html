@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haunt Your Inbox</title>
+  <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "KZ4l5vJdZWBT9VyTk",
+      });
+   })();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+    <div class="side-box left-box top-box">
+        <h3>Number one source for spectre sightings!</h3>
+    </div>
+    <div class="side-box right-box middle-box">
+        <h3>Delivered straight to your inbox, weekly.</h3>
+    </div>
+    <div class="side-box middle-middle-box">
+        
+        <div class="abox">
+        to: you
+        </div>
+        <div class="abox">
+        from: me
+        </div>
+        <div>
+            <img src="images/ghost_PNG81.png" alt="Ghost" style="width: 50%; height: auto;">
+        </div>
+    </div>
+
+    <div class="page-title">
+        <h1>Haunt Your Inbox...</h1>
+    </div>
+    
+        <div class="side-box left-box">
+            <h3>Sign up today, and get ghosted!</h3>
+        </div>
+    
+       
+    </div>
+
+  <!-- 2. HTML: Structure and built-in validation -->
+  <div class="signup-container">
+    
+    <form id="emailForm" class="form-group">
+      <label for="emailInput"></label>
+      <input 
+        type="email" 
+        id="emailInput" 
+        name="email" 
+        placeholder="you@example.com" 
+        required 
+      />
+      <button type="button" class="btn" onclick="sendEmail()">Subscribe</button>
+    </form>
+    <p id="statusMessage" class="message"></p>
+  </div>
+ <script type="text/javascript" src="script.js"></script>
+  
+</body>
+</html>
